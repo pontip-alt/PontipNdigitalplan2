@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แผนการจัดการเรียนรู้ดิจิทัล: Present Simple Tense - วิชาภาษาอังกฤษ 3</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Sarabun:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <style>
+        body { font-family: 'Sarabun', sans-serif; background-color: #f8fafc; }
+        h1, h2, h3, h4, h5, h6, .font-kanit { font-family: 'Kanit', sans-serif; }
+    </style>
+</head>
+<body class="text-gray-800 pb-20">
+
+    <!-- Navbar -->
+    <nav class="bg-gradient-to-r from-indigo-700 via-purple-700 to-sky-600 text-white p-4 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-white/20 p-2 rounded-full backdrop-blur-md">
+                    <i class="fa-solid fa-language text-2xl text-yellow-300"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-lg font-kanit block leading-tight">Digital Lesson Plan System</span>
+                    <span class="text-xs text-indigo-100">Active Learning & Interactive Web App Integration</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mx-auto max-w-5xl p-4 md:p-8 my-6 bg-white shadow-xl rounded-2xl border border-indigo-100">
+        
+        <!-- Header: School & Teacher Info -->
+        <header class="border-b-4 border-indigo-600 pb-6 mb-8">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-6">
+                <div class="flex-1">
+                    <span class="inline-block bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full font-bold mb-2">
+                        <i class="fa-solid fa-graduation-cap mr-1"></i> กลุ่มสาระการเรียนรู้ภาษาต่างประเทศ
+                    </span>
+                    <h1 class="text-3xl md:text-4xl font-bold text-gray-900 font-kanit">แผนการจัดการเรียนรู้เชิงรุก (Active Learning)</h1>
+                    <div class="mt-3 space-y-1">
+                        <h2 class="text-2xl font-bold text-indigo-700 font-kanit">เรื่อง Present Simple Tense (โครงสร้าง หน้าที่ และการนำไปใช้)</h2>
+                        <h3 class="text-sm text-gray-500 font-normal">วิชา ภาษาอังกฤษ 3 (รหัสวิชา อ22101)</h3>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-indigo-50 to-sky-50 p-5 rounded-xl border border-indigo-100 min-w-[280px] shadow-sm">
+                    <div class="flex items-center gap-3 mb-3 border-b border-indigo-200 pb-2">
+                        <div class="bg-indigo-600 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow"><i class="fa-solid fa-user-tie"></i></div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-semibold">ครูผู้สอน</p>
+                            <p class="font-bold text-indigo-900 text-base font-kanit">นางพรทิพย์ นิรันดร์ธรรม</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs md:text-sm text-gray-700">
+                        <p class="flex justify-between"><span><i class="fa-solid fa-book mr-2 text-indigo-500"></i>รายวิชา:</span> <span class="font-bold text-indigo-950">ภาษาอังกฤษ 3</span></p>
+                        <p class="flex justify-between"><span><i class="fa-solid fa-layer-group mr-2 text-indigo-500"></i>ระดับชั้น:</span> <span class="font-bold text-indigo-950">มัธยมศึกษาปีที่ 2</span></p>
+                        <p class="flex justify-between"><span><i class="fa-solid fa-clock mr-2 text-indigo-500"></i>เวลาเรียน:</span> <span class="font-bold text-indigo-950">2 คาบ (120 นาที)</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Innovation Link & Download Buttons -->
+            <div class="mt-6 p-5 bg-gradient-to-r from-indigo-600 via-purple-600 to-sky-600 rounded-xl text-white shadow-lg flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                    <div class="bg-white/20 p-3.5 rounded-2xl backdrop-blur-md border border-white/30">
+                        <i class="fa-solid fa-laptop-code text-3xl text-yellow-300"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg font-kanit">สื่อการเรียนรู้นวัตกรรม (Interactive Web Application)</h3>
+                        <p class="text-indigo-100 text-xs md:text-sm">English 3 Interactive App • Present Simple Tense Mastery</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                    <!-- Updated Button: Download Plan -->
+                    <a href="https://drive.google.com/file/d/1Kj0OxBauWfcDqk1tQ-fuvVvn1hYsx3Ed/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="bg-white/20 border border-white/40 text-white px-5 py-2.5 rounded-xl font-bold font-kanit hover:bg-white/30 transition shadow-md flex items-center justify-center text-sm backdrop-blur-md whitespace-nowrap">
+                        <i class="fa-brands fa-google-drive mr-2 text-yellow-300"></i> ดาวน์โหลดแผนฯ
+                    </a>
+                    
+                    <!-- Updated Button: Launch Live GitHub Pages App -->
+                    <a href="https://pontip-alt.github.io/PontipNdigitalplan/" target="_blank" rel="noopener noreferrer" class="bg-yellow-400 text-indigo-950 px-6 py-2.5 rounded-xl font-bold font-kanit hover:bg-yellow-300 transition shadow-lg transform hover:scale-105 flex items-center justify-center whitespace-nowrap text-sm">
+                        <i class="fa-solid fa-play mr-2"></i> เปิดใช้งาน App
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Left Column: Info & Standards -->
+            <div class="lg:col-span-1 space-y-6">
+                <!-- Learning Outcomes -->
+                <div class="bg-indigo-50/70 p-5 rounded-xl border-l-4 border-indigo-600 shadow-sm">
+                    <h3 class="font-bold text-lg text-indigo-900 mb-2 font-kanit flex items-center">
+                        <i class="fa-solid fa-bullseye text-indigo-600 mr-2"></i> ตัวชี้วัดและสาระสำคัญ
+                    </h3>
+                    <p class="text-xs md:text-sm text-gray-700 leading-relaxed text-justify">
+                        <strong>ต 1.1 ม.2/1, ต 1.2 ม.2/1:</strong> นักเรียนสามารถเข้าใจโครงสร้างไวยากรณ์ Present Simple Tense สามารถเลือกใช้กริยาตามประธานเอกพจน์และพหูพจน์ วางตำแหน่ง Adverb of Frequency ได้ถูกต้อง และนำไปใช้สื่อสารเกี่ยวกับกิจวัตรประจำวันและข้อเท็จจริงทั่วไปได้
+                    </p>
+                </div>
+
+                <!-- Core Competencies -->
+                <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm">
+                    <h3 class="font-bold text-base text-gray-800 mb-3 font-kanit flex items-center">
+                        <i class="fa-solid fa-star text-amber-500 mr-2"></i> สมรรถนะสำคัญของผู้เรียน
+                    </h3>
+                    <div class="space-y-2 text-xs font-semibold">
+                        <div class="bg-sky-50 text-sky-800 p-2.5 rounded-lg border border-sky-100 flex items-center gap-2">
+                            <i class="fa-solid fa-brain text-sky-600"></i> ความสามารถในการคิดวิเคราะห์ไวยากรณ์
+                        </div>
+                        <div class="bg-emerald-50 text-emerald-800 p-2.5 rounded-lg border border-emerald-100 flex items-center gap-2">
+                            <i class="fa-solid fa-comments text-emerald-600"></i> ความสามารถในการสื่อสารภาษาอังกฤษ
+                        </div>
+                        <div class="bg-amber-50 text-amber-800 p-2.5 rounded-lg border border-amber-100 flex items-center gap-2">
+                            <i class="fa-solid fa-gamepad text-amber-600"></i> การประยุกต์ใช้เทคโนโลยีดิจิทัลในการเรียนรู้
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Objectives KPA -->
+                <div class="bg-purple-50/70 p-5 rounded-xl border border-purple-100 shadow-sm">
+                    <h3 class="font-bold text-base text-purple-900 mb-3 font-kanit">
+                        <i class="fa-solid fa-check-double text-purple-600 mr-2"></i> จุดประสงค์การเรียนรู้ (KPA)
+                    </h3>
+                    <ul class="space-y-2.5 text-xs md:text-sm">
+                        <li class="flex items-start gap-2">
+                            <span class="bg-indigo-600 text-white text-xs px-2 py-0.5 rounded font-bold font-kanit">K</span>
+                            <span>ระบุโครงสร้างและกฎการเติม s/es ของ Present Simple Tense ได้ถูกต้อง</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="bg-emerald-600 text-white text-xs px-2 py-0.5 rounded font-bold font-kanit">P</span>
+                            <span>วิเคราะห์และเลือกรูปกริยาตอบคำถามในแบบทดสอบอินเทอร์แอคทีฟได้ถูกต้อง</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="bg-amber-600 text-white text-xs px-2 py-0.5 rounded font-bold font-kanit">A</span>
+                            <span>มีความกระตือรือร้นในการเรียนรู้ และร่วมมือทำกิจกรรมกลุ่มอย่างสร้างสรรค์</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Column: 5E Process -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-2xl border border-gray-200 shadow-lg overflow-hidden">
+                    <div class="bg-gradient-to-r from-indigo-800 to-purple-800 p-4 text-white flex justify-between items-center">
+                        <h3 class="font-bold text-lg md:text-xl font-kanit flex items-center">
+                            <i class="fa-solid fa-chalkboard-user mr-2 text-yellow-300"></i> กระบวนการจัดการเรียนรู้ (5E Active Learning)
+                        </h3>
+                        <span class="bg-white/20 text-xs px-3 py-1 rounded-full font-kanit">รวม 120 นาที</span>
+                    </div>
+
+                    <div class="p-6 space-y-6">
+                        
+                        <!-- Step 1 -->
+                        <div class="relative pl-8 border-l-2 border-indigo-200">
+                            <div class="absolute -left-[17px] top-0 bg-indigo-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow">1</div>
+                            <h4 class="font-bold text-gray-900 font-kanit text-base">1. ขั้นสร้างความสนใจ (Engagement) <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-full font-semibold ml-2">15 นาที</span></h4>
+                            <div class="mt-2 text-xs md:text-sm text-gray-600 space-y-2 leading-relaxed">
+                                <p>• <strong>Warm-up:</strong> ครูทักทายนักเรียนและสนทนาเกี่ยวกับภาพ กิจวัตรประจำวัน (Daily Routines) ผ่านบัตรภาพคำศัพท์</p>
+                                <p>• <strong>Hook Question:</strong> ครูถามคำถามกระตุ้นความคิด "What do you usually do every morning before coming to school?" เพื่อนำเข้าสู่เรื่อง Present Simple Tense</p>
+                                <p>• <strong>App Introduction:</strong> นักเรียนสแกน QR Code เข้าสู่เว็บแอปพลิเคชัน <strong>English 3 Interactive App</strong></p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="relative pl-8 border-l-2 border-indigo-200">
+                            <div class="absolute -left-[17px] top-0 bg-indigo-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow">2</div>
+                            <h4 class="font-bold text-gray-900 font-kanit text-base">2. ขั้นสำรวจและค้นหา (Exploration) <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-full font-semibold ml-2">35 นาที</span></h4>
+                            <div class="mt-2 text-xs md:text-sm text-gray-600 space-y-2 leading-relaxed">
+                                <p>• <strong>Learn Module:</strong> นักเรียนศึกษาเนื้อหาจากแท็บ <span class="text-indigo-600 font-bold">"1. เรียนรู้บทเรียน (Learn)"</span> สรุปกฎการเติม s/es, การใช้ Do/Does และตำแหน่ง Adverb of Frequency</p>
+                                <p>• <strong>Example Analysis:</strong> นักเรียนร่วมกันวิเคราะห์ตัวอย่างข้อสอบ 5 สถานการณ์ในแท็บ <span class="text-amber-600 font-bold">"2. ตัวอย่างการคิด (Examples)"</span> เพื่อทำความเข้าใจกระบวนการคิดวิเคราะห์ไวยากรณ์อย่างเป็นระบบ</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="relative pl-8 border-l-2 border-indigo-200">
+                            <div class="absolute -left-[17px] top-0 bg-indigo-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow">3</div>
+                            <h4 class="font-bold text-gray-900 font-kanit text-base">3. ขั้นอธิบายและลงข้อสรุป (Explanation) <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-full font-semibold ml-2">25 นาที</span></h4>
+                            <div class="mt-2 text-xs md:text-sm text-gray-600 space-y-2 leading-relaxed">
+                                <p>• <strong>Group Collaboration:</strong> แบ่งนักเรียนเป็นกลุ่ม ทำกิจกรรมผ่านโหมด <span class="text-emerald-600 font-bold">"ควิซกลุ่ม (Group Quiz)"</span> ในระบบ Web App</p>
+                                <p>• <strong>Concept Debrief:</strong> ครูและนักเรียนร่วมกันอภิปรายสรุปหลักประธานเอกพจน์/พหูพจน์ ข้อควรระวังในการเปลี่ยนกริยา และการสร้างประโยคปฏิเสธ/คำถาม</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="relative pl-8 border-l-2 border-indigo-200">
+                            <div class="absolute -left-[17px] top-0 bg-indigo-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow">4</div>
+                            <h4 class="font-bold text-gray-900 font-kanit text-base">4. ขั้นขยายความรู้ (Elaboration) <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-full font-semibold ml-2">30 นาที</span></h4>
+                            <div class="mt-2 text-xs md:text-sm text-gray-600 space-y-2 leading-relaxed">
+                                <p>• <strong>Personalized Solo Quiz:</strong> นักเรียนเข้าสู่โหมด <span class="text-indigo-600 font-bold">"ควิซเดี่ยว (Solo Quiz)"</span> โดยระบุเลขที่ประจำตัว [N] เพื่อสร้างโจทย์จำลองเฉพาะบุคคล 7 ภารกิจ</p>
+                                <p>• <strong>Self-Assessment:</strong> นักเรียนตรวจสอบคำตอบพร้อมดูคำอธิบายไวยากรณ์ (Explanation Popup) แบบทันทีเพื่อพัฒนาความเข้าใจรายบุคคล</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="relative pl-8 border-l-2 border-indigo-200">
+                            <div class="absolute -left-[17px] top-0 bg-indigo-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm shadow">5</div>
+                            <h4 class="font-bold text-gray-900 font-kanit text-base">5. ขั้นประเมินผล (Evaluation) <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-full font-semibold ml-2">15 นาที</span></h4>
+                            <div class="mt-2 text-xs md:text-sm text-gray-600 space-y-2 leading-relaxed">
+                                <p>• <strong>Reflection & Feedback:</strong> ครูสรุปผลคะแนน ประเมินพัฒนาการนักเรียน และเปิดโอกาสให้นักเรียนซักถามข้อสงสัย</p>
+                                <p>• <strong>Recognition:</strong> มอบคำชมเชยแก่นักเรียนที่ทำแบบทดสอบได้คะแนนดีและมีความเพียรพยายามในการเรียนรู้</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
